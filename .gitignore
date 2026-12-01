@@ -1,0 +1,18 @@
+# segredos e config pessoal
+twitch.env
+canais.json
+*.env
+credenciais/
+
+# saída
+clips/
+buffer/
+work/
+logs/
+*.pid
+*.mp4
+*.m4a
+*.ts
+
+__pycache__/
+*.pyc

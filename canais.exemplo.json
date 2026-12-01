@@ -1,0 +1,5 @@
+{
+  "canal_da_twitch": {"plataforma": "twitch"},
+  "canal_do_youtube": {"plataforma": "youtube", "url": "https://www.youtube.com/@canal/live", "antes": 140, "depois": 90, "atraso_chat": 40},
+  "canal_da_kick": {"plataforma": "kick", "url": "https://kick.com/canal"}
+}

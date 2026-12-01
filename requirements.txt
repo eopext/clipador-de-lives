@@ -1,0 +1,3 @@
+streamlink
+yt-dlp
+websocket-client
